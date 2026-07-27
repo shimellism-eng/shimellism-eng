@@ -15,7 +15,7 @@ An open-source Agent Skill that can plan an essay, write from scratch, revise an
 - Treats text-only AI analysis as an uncertain signal, never proof of authorship.
 - Works with Codex and the open Agent Skills format.
 
-[Explore the project](https://github.com/shimellism-eng/essay-writer-editor) · [Read the documentation](https://github.com/shimellism-eng/essay-writer-editor#readme) · [Share an idea](https://github.com/shimellism-eng/essay-writer-editor/discussions)
+[Explore the project](https://github.com/shimellism-eng/essay-writer-editor) · [View on Skills](https://skills.sh/shimellism-eng/essay-writer-editor/essay-writer) · [Share an idea](https://github.com/shimellism-eng/essay-writer-editor/discussions)
 
 ## Current focus
 
